@@ -1,6 +1,6 @@
 {
- "exported_at": "2026-11-28T04:51:51.000Z",
- "next_signal_id": "SQ-0115",
+ "exported_at": "2026-11-29T04:36:16.000Z",
+ "next_signal_id": "SQ-0116",
  "risks": [
   {
    "id": "ER-01",
@@ -403,6 +403,15 @@
    "proposed": true,
    "risk_id": "",
    "summary": "JMIC's 26 Nov advisory counts 17 tankers struck in Hormuz since 1 Nov and keeps the threat at severe; the tanker Kun Peng was hit and set on"
+  },
+  {
+   "id": "SQ-0115",
+   "captured": "2026-11-29",
+   "url": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-nov-28-2026-1.500764393",
+   "decision": "Watch",
+   "proposed": true,
+   "risk_id": "",
+   "summary": "On 28 Nov UKMTO classed the boarding of a cargo ship 63 nm SW of Balhaf in the Gulf of Aden as a hijacking (hijackers later left). On 27 Nov"
   }
  ],
  "sources": [
