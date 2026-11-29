@@ -1,0 +1,26 @@
+{
+ "at": "2026-11-29T04:35:57Z",
+ "by": "claude",
+ "note": "Daily scan 29 Nov: hijacking in the Gulf of Aden, US disables a blockade-runner, Gulf oil flows down a fifth. No UAE attacks.",
+ "signals": [
+  {
+   "captured": "2026-11-29",
+   "published": "2026-11-28",
+   "source": "Gulf News / Khaleej Times / TradeArabia: UAE business and utilities",
+   "url": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-nov-28-2026-1.500764393",
+   "summary": "On 28 Nov UKMTO classed the boarding of a cargo ship 63 nm SW of Balhaf in the Gulf of Aden as a hijacking (hijackers later left). On 27 Nov CENTCOM disabled the Pacific Archer in the Gulf of Oman for trying to breach the blockade. Rystad estimates Gulf oil flows fell about 20% in early November versus October. Etihad extended Riyadh and Dammam flight cancellations to 31 Dec.",
+   "level": "Regional",
+   "area": "Supply chain",
+   "func": "Procurement and supply chain",
+   "horizon": "Short",
+   "touches": "Yes",
+   "conf": "High",
+   "check": "Both sea routes into the UAE, Hormuz and the Gulf of Aden or Red Sea, now carry boarding or strike risk. Check which critical equipment orders come via the Red Sea and whether suppliers have priced Cape routing.",
+   "checked": "Yes",
+   "decision": "Watch",
+   "risk_id": "",
+   "notes": "Opened Gulf News (28 Nov, grade C) citing UKMTO, CENTCOM and Rystad. IRGC also claims a tanker hit a mine at the entrance to Khasab port (unverified; Republic World 28 Nov). Follows SQ-0095. Relevant to ER-01."
+  }
+ ],
+ "new_sources": []
+}
