@@ -1,6 +1,6 @@
 {
- "exported_at": "2026-11-29T04:56:54.000Z",
- "next_signal_id": "SQ-0116",
+ "exported_at": "2026-11-30T04:37:17.000Z",
+ "next_signal_id": "SQ-0118",
  "risks": [
   {
    "id": "ER-01",
@@ -412,6 +412,24 @@
    "proposed": true,
    "risk_id": "",
    "summary": "On 28 Nov UKMTO classed the boarding of a cargo ship 63 nm SW of Balhaf in the Gulf of Aden as a hijacking (hijackers later left). On 27 Nov"
+  },
+  {
+   "id": "SQ-0116",
+   "captured": "2026-11-30",
+   "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
+   "decision": "Watch",
+   "proposed": true,
+   "risk_id": "",
+   "summary": "CENTCOM said US aircraft destroyed an IRGC unmanned surface vessel in Hormuz on 29 Nov that was suspected of preparing to lay sea mines, bef"
+  },
+  {
+   "id": "SQ-0117",
+   "captured": "2026-11-30",
+   "url": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-nov-29-2026-1.500765207",
+   "decision": "Watch",
+   "proposed": true,
+   "risk_id": "",
+   "summary": "After a reported Saudi strike on Yemen's Ras Isa fuel terminal, the Houthis threatened Saudi Red Sea ports including Jeddah and told shippin"
   }
  ],
  "sources": [
