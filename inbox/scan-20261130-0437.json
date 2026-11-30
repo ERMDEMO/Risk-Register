@@ -1,0 +1,44 @@
+{
+ "at": "2026-11-30T04:37:01Z",
+ "by": "claude",
+ "note": "Daily scan 30 Nov: US destroys an Iranian mine-laying drone boat in Hormuz; Houthis threaten Jeddah and Saudi Red Sea ports.",
+ "signals": [
+  {
+   "captured": "2026-11-30",
+   "published": "2026-11-30",
+   "source": "Gulf News / Khaleej Times / TradeArabia: UAE business and utilities",
+   "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
+   "summary": "CENTCOM said US aircraft destroyed an IRGC unmanned surface vessel in Hormuz on 29 Nov that was suspected of preparing to lay sea mines, before any were laid. Iran's navy again claimed two tankers, one a supertanker, hit mines on 'unauthorised' routes. It is the first US-confirmed sign of an active Iranian mine-laying effort.",
+   "level": "Regional",
+   "area": "Supply chain",
+   "func": "Procurement and supply chain",
+   "horizon": "Short",
+   "touches": "Yes",
+   "conf": "High",
+   "check": "A confirmed mine-laying attempt raises the chance of a longer full closure, since mine clearance takes weeks. Size buffer stock for critical spares on a closure of a month or more, not days.",
+   "checked": "Yes",
+   "decision": "Watch",
+   "risk_id": "",
+   "notes": "Opened Gulf News live blog (30 Nov) citing CENTCOM; mine claims per Gulf News 29 Nov citing AP. Relevant to ER-01."
+  },
+  {
+   "captured": "2026-11-30",
+   "published": "2026-11-29",
+   "source": "Gulf News / Khaleej Times / TradeArabia: UAE business and utilities",
+   "url": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-nov-29-2026-1.500765207",
+   "summary": "After a reported Saudi strike on Yemen's Ras Isa fuel terminal, the Houthis threatened Saudi Red Sea ports including Jeddah and told shipping companies to pull vessels out. Pakistan said it will deploy troops to Saudi Arabia under the August defence pact. Etihad's Riyadh and Dammam flights stay cancelled to 31 Dec.",
+   "level": "Regional",
+   "area": "Supply chain",
+   "func": "Procurement and supply chain",
+   "horizon": "Short",
+   "touches": "Unsure",
+   "conf": "Medium",
+   "check": "A threat to Jeddah would hit the Red Sea and Saudi land-bridge alternatives to Hormuz. Check whether any contingency supply routes for critical equipment rely on Jeddah or Saudi transit.",
+   "checked": "Unsure",
+   "decision": "Watch",
+   "risk_id": "",
+   "notes": "Opened Gulf News (29 Nov, grade C) citing Al Masirah and the coalition. Follows SQ-0115. Relevant to ER-01."
+  }
+ ],
+ "new_sources": []
+}
