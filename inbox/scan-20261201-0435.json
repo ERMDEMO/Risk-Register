@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-01T04:35:56Z",
+ "by": "claude",
+ "note": "Daily scan 1 Dec: Iran names US-linked AI data centres in the region as possible targets; Russian Hormuz proposal welcomed.",
+ "signals": [
+  {
+   "captured": "2026-12-01",
+   "published": "2026-11-30",
+   "source": "Gulf News / Khaleej Times / TradeArabia: UAE business and utilities",
+   "url": "https://gulfnews.com/world/mena/middle-east-conflict-what-uae-residents-should-know-this-evening-november-30-2026-1.500766525",
+   "summary": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, warned on 30 Nov that Iran could target AI data centres linked to US companies in the region if Washington resumes military action. Iran also welcomed a Russian proposal for regional Hormuz security arrangements, with a possible Moscow meeting next month. No attacks on the UAE.",
+   "level": "Regional",
+   "area": "Operations",
+   "func": "Network operations and control",
+   "horizon": "Short",
+   "touches": "Yes",
+   "conf": "Medium",
+   "check": "Large data-centre campuses are major loads and grid connection points in Abu Dhabi. Check the protection and load-rejection plans for substations feeding data centres, and how a sudden loss or trip of that load would affect the network.",
+   "checked": "Yes",
+   "decision": "Watch",
+   "risk_id": "",
+   "notes": "Opened Gulf News evening briefing (30 Nov, grade C). MEED (4 Mar) reported outages after incidents at two UAE data centres earlier in the war. A tanker and tug struck in Hormuz (UKMTO, 30 Nov) could not be opened. Relevant to ER-02 and ER-08."
+  }
+ ],
+ "new_sources": []
+}
