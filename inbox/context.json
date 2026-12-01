@@ -1,6 +1,6 @@
 {
- "exported_at": "2026-11-30T05:05:35.000Z",
- "next_signal_id": "SQ-0118",
+ "exported_at": "2026-12-01T04:36:18.000Z",
+ "next_signal_id": "SQ-0119",
  "risks": [
   {
    "id": "ER-01",
@@ -430,6 +430,15 @@
    "proposed": true,
    "risk_id": "",
    "summary": "After a reported Saudi strike on Yemen's Ras Isa fuel terminal, the Houthis threatened Saudi Red Sea ports including Jeddah and told shippin"
+  },
+  {
+   "id": "SQ-0118",
+   "captured": "2026-12-01",
+   "url": "https://gulfnews.com/world/mena/middle-east-conflict-what-uae-residents-should-know-this-evening-november-30-2026-1.500766525",
+   "decision": "Watch",
+   "proposed": true,
+   "risk_id": "",
+   "summary": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, warned on 30 Nov that Iran could target AI data centres linked to US c"
   }
  ],
  "sources": [
