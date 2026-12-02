@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-02T04:36:06Z",
+ "by": "claude",
+ "note": "Daily scan 2 Dec (UAE National Day): Houthi strike on a Saudi gas facility, Iran hints at challenging the blockade, another attack off Dibba. No attacks on UAE land.",
+ "signals": [
+  {
+   "captured": "2026-12-02",
+   "published": "2026-12-01",
+   "source": "Gulf News / Khaleej Times / TradeArabia: UAE business and utilities",
+   "url": "https://gulfnews.com/uae/middle-east-war-9-things-uae-residents-need-to-know-tonight-december-1-1.500767778",
+   "summary": "A Houthi drone attack hit a gas facility in Khamis Mushait, Saudi Arabia, on 30 Nov; the coalition reported no casualties or outage, and on 1 Dec intercepted cruise missiles toward Riyadh and six drones over the Eastern Province. Iran's navy commander said Tehran could soon act to challenge the US blockade. Brent rose 2.8% to $92.93.",
+   "level": "Regional",
+   "area": "Operations",
+   "func": "Network operations and control",
+   "horizon": "Short",
+   "touches": "Unsure",
+   "conf": "Medium",
+   "check": "Gas facilities feeding power generation remain targets in neighbouring states. Confirm that fuel supply contingencies for generation partners and back-up supply for critical sites are current.",
+   "checked": "Unsure",
+   "decision": "Watch",
+   "risk_id": "",
+   "notes": "Opened Gulf News evening briefing (1 Dec, grade C) citing the Saudi coalition, Fars and Reuters. IRGC claims of three more tankers hitting mines are unverified. Relevant to ER-02."
+  },
+  {
+   "captured": "2026-12-02",
+   "published": "2026-12-01",
+   "source": "News wires: Reuters, AFP, DPA (via republishing sites)",
+   "url": "https://www.solaceglobal.com/news/2026/12/01/gulf-sitrep-011226/",
+   "summary": "Solace Global's Gulf update (27 Nov-1 Dec) reports a tugboat attacked off Dibba in UAE waters on 27-28 Nov and about 20 vessels attacked in Hormuz during November. It notes no attacks on UAE land or infrastructure in the period, UAE airspace open, and heightened risk to Gulf energy sites and US-linked AI data centres if hostilities resume.",
+   "level": "Local",
+   "area": "Supply chain",
+   "func": "Procurement and supply chain",
+   "horizon": "Short",
+   "touches": "Yes",
+   "conf": "Medium",
+   "check": "The east-coast anchorages off Dibba and Khor Fakkan keep being hit. No new action beyond SQ-0108; keep checking routing for critical spares through east-coast ports.",
+   "checked": "Yes",
+   "decision": "Watch",
+   "risk_id": "",
+   "notes": "Opened Solace Global situation report (1 Dec), a security consultancy; not in the source list, nearest listed name used. Follows SQ-0108 and SQ-0118. Relevant to ER-01."
+  }
+ ],
+ "new_sources": []
+}
