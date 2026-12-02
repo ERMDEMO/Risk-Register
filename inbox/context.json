@@ -1,6 +1,6 @@
 {
- "exported_at": "2026-12-01T06:00:45.000Z",
- "next_signal_id": "SQ-0119",
+ "exported_at": "2026-12-02T04:36:25.000Z",
+ "next_signal_id": "SQ-0121",
  "risks": [
   {
    "id": "ER-01",
@@ -439,6 +439,24 @@
    "proposed": true,
    "risk_id": "",
    "summary": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, warned on 30 Nov that Iran could target AI data centres linked to US c"
+  },
+  {
+   "id": "SQ-0119",
+   "captured": "2026-12-02",
+   "url": "https://gulfnews.com/uae/middle-east-war-9-things-uae-residents-need-to-know-tonight-december-1-1.500767778",
+   "decision": "Watch",
+   "proposed": true,
+   "risk_id": "",
+   "summary": "A Houthi drone attack hit a gas facility in Khamis Mushait, Saudi Arabia, on 30 Nov; the coalition reported no casualties or outage, and on "
+  },
+  {
+   "id": "SQ-0120",
+   "captured": "2026-12-02",
+   "url": "https://www.solaceglobal.com/news/2026/12/01/gulf-sitrep-011226/",
+   "decision": "Watch",
+   "proposed": true,
+   "risk_id": "",
+   "summary": "Solace Global's Gulf update (27 Nov-1 Dec) reports a tugboat attacked off Dibba in UAE waters on 27-28 Nov and about 20 vessels attacked in "
   }
  ],
  "sources": [
