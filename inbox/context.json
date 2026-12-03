@@ -1,6 +1,6 @@
 {
- "exported_at": "2026-12-02T05:57:50.000Z",
- "next_signal_id": "SQ-0121",
+ "exported_at": "2026-12-03T04:37:16.000Z",
+ "next_signal_id": "SQ-0123",
  "risks": [
   {
    "id": "ER-01",
@@ -457,6 +457,24 @@
    "proposed": true,
    "risk_id": "",
    "summary": "Solace Global's Gulf update (27 Nov-1 Dec) reports a tugboat attacked off Dibba in UAE waters on 27-28 Nov and about 20 vessels attacked in "
+  },
+  {
+   "id": "SQ-0121",
+   "captured": "2026-12-03",
+   "url": "https://www.aa.com.tr/en/middle-east/tanker-hit-by-unknown-projectile-while-exiting-strait-of-hormuz-uk-maritime-agency-says/4145593",
+   "decision": "Watch",
+   "proposed": true,
+   "risk_id": "",
+   "summary": "UKMTO said an LNG tanker was struck by an unknown projectile while leaving the Strait of Hormuz on 2 Dec; crew safe, damage being assessed. "
+  },
+  {
+   "id": "SQ-0122",
+   "captured": "2026-12-03",
+   "url": "https://gulfnews.com/uae/middle-east-war-9-things-uae-residents-need-to-know-tonight-december-2-1.500769170",
+   "decision": "Watch",
+   "proposed": true,
+   "risk_id": "",
+   "summary": "On 2 Dec Trump said the US is no longer seeking an agreement with Iran. Iran's vice president and an IRGC official said countermeasures agai"
   }
  ],
  "sources": [
