@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-03T04:36:54Z",
+ "by": "claude",
+ "note": "Daily scan 3 Dec: LNG tanker struck leaving Hormuz; US says it is no longer seeking a deal, Iran promises blockade countermeasures soon.",
+ "signals": [
+  {
+   "captured": "2026-12-03",
+   "published": "2026-12-02",
+   "source": "News wires: Reuters, AFP, DPA (via republishing sites)",
+   "url": "https://www.aa.com.tr/en/middle-east/tanker-hit-by-unknown-projectile-while-exiting-strait-of-hormuz-uk-maritime-agency-says/4145593",
+   "summary": "UKMTO said an LNG tanker was struck by an unknown projectile while leaving the Strait of Hormuz on 2 Dec; crew safe, damage being assessed. India named it as the Liberia-flagged MT Glasgow. Most recent strikes have been on crude and product tankers; an attack on an LNG carrier widens the risk to regional gas supply.",
+   "level": "Regional",
+   "area": "Supply chain",
+   "func": "Procurement and supply chain",
+   "horizon": "Short",
+   "touches": "Unsure",
+   "conf": "High",
+   "check": "UAE power generation relies partly on imported gas and LNG. Ask generation partners whether LNG cargo delays would affect gas supply to power plants this winter, and what fuel back-up exists.",
+   "checked": "Yes",
+   "decision": "Watch",
+   "risk_id": "",
+   "notes": "Opened Anadolu (2 Dec) citing UKMTO; ship name and crew per Gulf News 2 Dec citing Indian authorities. Relevant to ER-01 and ER-02."
+  },
+  {
+   "captured": "2026-12-03",
+   "published": "2026-12-02",
+   "source": "Gulf News / Khaleej Times / TradeArabia: UAE business and utilities",
+   "url": "https://gulfnews.com/uae/middle-east-war-9-things-uae-residents-need-to-know-tonight-december-2-1.500769170",
+   "summary": "On 2 Dec Trump said the US is no longer seeking an agreement with Iran. Iran's vice president and an IRGC official said countermeasures against the US blockade would come soon. Israel is reportedly preparing another offensive, which the US is trying to restrain. Saudi Arabia and Qatar signed a defence pact. No attacks on the UAE.",
+   "level": "Regional",
+   "area": "Strategy and projects",
+   "func": "Strategy and planning",
+   "horizon": "Short",
+   "touches": "Unsure",
+   "conf": "Medium",
+   "check": "The diplomatic track has weakened and both Iran and Israel signal action. Treat the next weeks as elevated risk for strikes on Gulf energy sites; keep the crisis team on the alert level set after SQ-0106.",
+   "checked": "Unsure",
+   "decision": "Watch",
+   "risk_id": "",
+   "notes": "Opened Gulf News evening briefing (2 Dec, grade C). Relevant to ER-02."
+  }
+ ],
+ "new_sources": []
+}
