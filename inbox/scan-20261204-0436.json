@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-04T04:36:24Z",
+ "by": "claude",
+ "note": "Daily scan 4 Dec: Hormuz fighting at highest intensity since summer; Iran's armed forces chief threatens all regional infrastructure if its power or gas sites are hit.",
+ "signals": [
+  {
+   "captured": "2026-12-04",
+   "published": "2026-12-03",
+   "source": "News wires: Reuters, AFP, DPA (via republishing sites)",
+   "url": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/amp/",
+   "summary": "The NYT reports US-Iran fighting around Hormuz is at its most intense since summer: Iran has hit at least 15 merchant ships under US protection since mid-November and attacked US bases in the Gulf. Iran's armed forces chief said Iran would 'not leave any infrastructure in the region' if its power, gas or refinery sites are struck.",
+   "level": "Regional",
+   "area": "Operations",
+   "func": "Network operations and control",
+   "horizon": "Short",
+   "touches": "Yes",
+   "conf": "Medium",
+   "check": "Iran's top military officer now names power sites in a tit-for-tat threat. Check physical protection, spare transformer stock and restoration plans for critical substations, and the escalation triggers in the crisis plan.",
+   "checked": "Yes",
+   "decision": "Watch",
+   "risk_id": "",
+   "notes": "Opened Times of Israel (3 Dec) citing the NYT, Iranian state media and agencies. Also: US Treasury proposed cutting UAE branches of Pakistan's UBL from dollar banking over alleged Iran sanctions evasion (same page; not verified elsewhere). Relevant to ER-02; follows SQ-0103 and SQ-0122."
+  }
+ ],
+ "new_sources": []
+}
