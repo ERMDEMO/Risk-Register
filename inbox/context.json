@@ -1,6 +1,6 @@
 {
- "exported_at": "2026-12-03T06:07:33.000Z",
- "next_signal_id": "SQ-0123",
+ "exported_at": "2026-12-04T04:36:44.000Z",
+ "next_signal_id": "SQ-0124",
  "risks": [
   {
    "id": "ER-01",
@@ -475,6 +475,15 @@
    "proposed": true,
    "risk_id": "",
    "summary": "On 2 Dec Trump said the US is no longer seeking an agreement with Iran. Iran's vice president and an IRGC official said countermeasures agai"
+  },
+  {
+   "id": "SQ-0123",
+   "captured": "2026-12-04",
+   "url": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/amp/",
+   "decision": "Watch",
+   "proposed": true,
+   "risk_id": "",
+   "summary": "The NYT reports US-Iran fighting around Hormuz is at its most intense since summer: Iran has hit at least 15 merchant ships under US protect"
   }
  ],
  "sources": [
