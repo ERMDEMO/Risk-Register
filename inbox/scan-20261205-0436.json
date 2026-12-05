@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:36:00Z",
+ "by": "claude",
+ "note": "Daily scan 5 Dec: tanker fire with injuries at the Fujairah anchorage; Iran threatens countries joining the US blockade.",
+ "signals": [
+  {
+   "captured": "2026-12-05",
+   "published": "2026-12-04",
+   "source": "News wires: Reuters, AFP, DPA (via republishing sites)",
+   "url": "https://www.arabnews.com/middle-east/several-wounded-after-oil-tanker-catches-fire-off-uaes-fujairah-3015211",
+   "summary": "UKMTO reported an engine-room fire on a Panama-flagged oil tanker at anchor about 16 km east of Fujairah on 4 Dec; Vanguard says three crew were injured and evacuated. The cause is not confirmed, and local authorities are assisting. It follows strikes off Khor Fakkan and Dibba, putting the Fujairah anchorage, the main Hormuz bypass, in the risk zone.",
+   "level": "Local",
+   "area": "Supply chain",
+   "func": "Procurement and supply chain",
+   "horizon": "Short",
+   "touches": "Yes",
+   "conf": "Medium",
+   "check": "If Fujairah anchorage becomes unsafe, east-coast imports and bunkering slow down. Check which critical-spares shipments are due through Fujairah or Khor Fakkan in the next two months and agree fallback ports with suppliers.",
+   "checked": "Yes",
+   "decision": "Add to existing risk",
+   "risk_id": "ER-01",
+   "notes": "Opened Arab News (4 Dec) carrying Reuters, citing UKMTO and Vanguard. Cause unconfirmed. Follows SQ-0108 and SQ-0120."
+  },
+  {
+   "captured": "2026-12-05",
+   "published": "2026-12-04",
+   "source": "Gulf News / Khaleej Times / TradeArabia: UAE business and utilities",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-10-things-uae-residents-need-to-know-tonight-december-4-1.500771648",
+   "summary": "On 4 Dec Iran warned that countries taking part in the US naval blockade could face a 'collective response', and Mohsen Rezaei said Hormuz will not reopen until Iran's seven conditions are met. CENTCOM says it has turned back 163 commercial vessels. The IRGC claims three tankers hit mines (unverified). Houthi missiles targeted Riyadh for a second night.",
+   "level": "Regional",
+   "area": "Strategy and projects",
+   "func": "Strategy and planning",
+   "horizon": "Short",
+   "touches": "Unsure",
+   "conf": "Medium",
+   "check": "A threat aimed at states that support the blockade could extend to GCC hosts of US forces, including the UAE. Keep crisis plans at the current alert level and watch for any Iranian statement naming the UAE.",
+   "checked": "Unsure",
+   "decision": "Watch",
+   "risk_id": "",
+   "notes": "Opened Gulf News evening briefing (4 Dec, grade C). No attacks on the UAE. Relevant to ER-02; follows SQ-0123."
+  }
+ ],
+ "new_sources": []
+}
