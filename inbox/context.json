@@ -1,6 +1,6 @@
 {
- "exported_at": "2026-12-04T05:01:22.000Z",
- "next_signal_id": "SQ-0124",
+ "exported_at": "2026-12-05T04:36:16.000Z",
+ "next_signal_id": "SQ-0126",
  "risks": [
   {
    "id": "ER-01",
@@ -484,6 +484,24 @@
    "proposed": true,
    "risk_id": "",
    "summary": "The NYT reports US-Iran fighting around Hormuz is at its most intense since summer: Iran has hit at least 15 merchant ships under US protect"
+  },
+  {
+   "id": "SQ-0124",
+   "captured": "2026-12-05",
+   "url": "https://www.arabnews.com/middle-east/several-wounded-after-oil-tanker-catches-fire-off-uaes-fujairah-3015211",
+   "decision": "Add to existing risk",
+   "proposed": true,
+   "risk_id": "ER-01",
+   "summary": "UKMTO reported an engine-room fire on a Panama-flagged oil tanker at anchor about 16 km east of Fujairah on 4 Dec; Vanguard says three crew "
+  },
+  {
+   "id": "SQ-0125",
+   "captured": "2026-12-05",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-10-things-uae-residents-need-to-know-tonight-december-4-1.500771648",
+   "decision": "Watch",
+   "proposed": true,
+   "risk_id": "",
+   "summary": "On 4 Dec Iran warned that countries taking part in the US naval blockade could face a 'collective response', and Mohsen Rezaei said Hormuz w"
   }
  ],
  "sources": [
