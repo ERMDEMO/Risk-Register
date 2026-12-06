@@ -1,6 +1,6 @@
 {
- "exported_at": "2026-12-05T04:53:22.000Z",
- "next_signal_id": "SQ-0126",
+ "exported_at": "2026-12-06T04:36:32.000Z",
+ "next_signal_id": "SQ-0128",
  "risks": [
   {
    "id": "ER-01",
@@ -502,6 +502,24 @@
    "proposed": true,
    "risk_id": "",
    "summary": "On 4 Dec Iran warned that countries taking part in the US naval blockade could face a 'collective response', and Mohsen Rezaei said Hormuz w"
+  },
+  {
+   "id": "SQ-0126",
+   "captured": "2026-12-06",
+   "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
+   "decision": "Add to existing risk",
+   "proposed": true,
+   "risk_id": "ER-01",
+   "summary": "UKMTO reported two more incidents off Fujairah on 5 Dec: a tanker struck by a projectile 18 nm east of Fujairah (fire put out, crew safe) an"
+  },
+  {
+   "id": "SQ-0127",
+   "captured": "2026-12-06",
+   "url": "https://gulfnews.com/world/mena/middle-east-conflict-key-developments-uae-residents-need-to-know-this-evening-december-5-1.500772548",
+   "decision": "Watch",
+   "proposed": true,
+   "risk_id": "",
+   "summary": "The Washington Post reports an Iranian missile downed a US F-16 near Hormuz on 4 Dec; the pilot ejected near Oman and was rescued. The IRGC "
   }
  ],
  "sources": [
