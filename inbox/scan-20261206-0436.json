@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-06T04:36:14Z",
+ "by": "claude",
+ "note": "Daily scan 6 Dec: three incidents at the Fujairah anchorage in two days; reported Iranian shoot-down of a US F-16 near Hormuz.",
+ "signals": [
+  {
+   "captured": "2026-12-06",
+   "published": "2026-12-05",
+   "source": "gCaptain: shipping and Hormuz reporting",
+   "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
+   "summary": "UKMTO reported two more incidents off Fujairah on 5 Dec: a tanker struck by a projectile 18 nm east of Fujairah (fire put out, crew safe) and a tanker at anchor 10 nm east (condition unknown). This follows the 4 Dec engine-room fire 9 nm east that injured crew: three incidents at the Fujairah anchorage in two days. The tanker Desh Viraat was also hit near Hormuz.",
+   "level": "Local",
+   "area": "Supply chain",
+   "func": "Procurement and supply chain",
+   "horizon": "Short",
+   "touches": "Yes",
+   "conf": "High",
+   "check": "Fujairah, the main Hormuz bypass, is now a repeated target. Confirm with suppliers which shipments of critical spares are routed via Fujairah, and agree fallback routing (Khalifa Port, or land via Oman or Saudi Arabia).",
+   "checked": "Yes",
+   "decision": "Add to existing risk",
+   "risk_id": "ER-01",
+   "notes": "Opened gCaptain (5 Dec) carrying Reuters, citing UKMTO; Desh Viraat per Gulf News 5 Dec citing India's shipping ministry. Updates SQ-0124."
+  },
+  {
+   "captured": "2026-12-06",
+   "published": "2026-12-05",
+   "source": "Gulf News / Khaleej Times / TradeArabia: UAE business and utilities",
+   "url": "https://gulfnews.com/world/mena/middle-east-conflict-key-developments-uae-residents-need-to-know-this-evening-december-5-1.500772548",
+   "summary": "The Washington Post reports an Iranian missile downed a US F-16 near Hormuz on 4 Dec; the pilot ejected near Oman and was rescued. The IRGC claims it seized an unmanned US vessel. The Houthis threatened Saudi Aramco's headquarters and Al Faisaliah Tower in Riyadh. Trump says Iran's oil exports are at zero. No UAE incidents.",
+   "level": "Regional",
+   "area": "Strategy and projects",
+   "func": "Strategy and planning",
+   "horizon": "Short",
+   "touches": "Unsure",
+   "conf": "Medium",
+   "check": "Shooting down a US jet is a major step and invites US retaliation, which Iran has said would bring strikes on regional infrastructure. Keep the crisis team on high alert over the coming days.",
+   "checked": "Unsure",
+   "decision": "Watch",
+   "risk_id": "",
+   "notes": "Opened Gulf News evening briefing (5 Dec, grade C) citing the Washington Post, CENTCOM and the Houthis. Cause of the F-16 loss not confirmed by Trump. Relevant to ER-02; follows SQ-0123 and SQ-0125."
+  }
+ ],
+ "new_sources": []
+}
