@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-07T04:36:05Z",
+ "by": "claude",
+ "note": "Daily scan 7 Dec: another tanker hit near Hormuz; extended GPS interference warning over the Gulf of Oman. No UAE incidents.",
+ "signals": [
+  {
+   "captured": "2026-12-07",
+   "published": "2026-12-06",
+   "source": "Gulf News / Khaleej Times / TradeArabia: UAE business and utilities",
+   "url": "https://gulfnews.com/world/gulf/middle-east-conflict-10-key-developments-for-uae-residents-this-evening-december-6-2026-1.500773271",
+   "summary": "UKMTO reported another anchored tanker hit by a projectile near Hormuz at 05:56 UTC on 6 Dec; crew safe. Iran renewed an aviation warning to 10 Jan 2027 citing GPS interference and communications disruption over the Gulf of Oman. Iran says its Qatar- and Pakistan-brokered peace offer has had no US reply. Iran also showed a cruise missile it says can coordinate swarm attacks.",
+   "level": "Regional",
+   "area": "Cyber and technology",
+   "func": "Network operations and control",
+   "horizon": "Short",
+   "touches": "Unsure",
+   "conf": "Medium",
+   "check": "Sustained GPS interference near the east coast can affect GPS-based time sync used by protection relays, PMUs and SCADA. Check that substations in the east and north have holdover clocks or alternative time sources.",
+   "checked": "Unsure",
+   "decision": "Watch",
+   "risk_id": "",
+   "notes": "Opened Gulf News evening briefing (6 Dec, grade C) citing UKMTO and Iran's civil aviation authority. FXStreet analysis on Fujairah targeting could not be opened. Follows SQ-0126."
+  }
+ ],
+ "new_sources": []
+}
