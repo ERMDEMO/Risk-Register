@@ -1,6 +1,6 @@
 {
- "exported_at": "2026-12-07T05:07:28.000Z",
- "next_signal_id": "SQ-0129",
+ "exported_at": "2026-12-08T04:36:15.000Z",
+ "next_signal_id": "SQ-0130",
  "risks": [
   {
    "id": "ER-01",
@@ -529,6 +529,15 @@
    "proposed": true,
    "risk_id": "",
    "summary": "UKMTO reported another anchored tanker hit by a projectile near Hormuz at 05:56 UTC on 6 Dec; crew safe. Iran renewed an aviation warning to"
+  },
+  {
+   "id": "SQ-0129",
+   "captured": "2026-12-08",
+   "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
+   "decision": "Watch",
+   "proposed": true,
+   "risk_id": "",
+   "summary": "UKMTO reported a second LNG carrier hit by a projectile while leaving Hormuz on 7 Dec; an onboard fire was not fully contained, crew safe, v"
   }
  ],
  "sources": [
