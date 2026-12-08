@@ -1,0 +1,26 @@
+{
+ "at": "2026-12-08T04:35:54Z",
+ "by": "claude",
+ "note": "Daily scan 8 Dec: second LNG carrier hit leaving Hormuz; seven tankers attacked since 4 Dec. Zawya item on desalination outside Hormuz could not be opened.",
+ "signals": [
+  {
+   "captured": "2026-12-08",
+   "published": "2026-12-07",
+   "source": "gCaptain: shipping and Hormuz reporting",
+   "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
+   "summary": "UKMTO reported a second LNG carrier hit by a projectile while leaving Hormuz on 7 Dec; an onboard fire was not fully contained, crew safe, vessel unnamed. It follows the Glasgow on 2 Dec. gCaptain counts seven tankers attacked since 4 Dec, including several at the Fujairah anchorage; UKMTO has reclassified the 4 Dec Fujairah engine-room fire as an attack.",
+   "level": "Regional",
+   "area": "Supply chain",
+   "func": "Procurement and supply chain",
+   "horizon": "Short",
+   "touches": "Unsure",
+   "conf": "High",
+   "check": "Two LNG carriers hit in five days suggests gas cargoes are now deliberate targets. Ask generation partners for their gas and LNG supply outlook for winter peaks and the back-up fuel position for plants supplying the network.",
+   "checked": "Yes",
+   "decision": "Watch",
+   "risk_id": "",
+   "notes": "Opened gCaptain (7 Dec) citing UKMTO; reclassification per Oil & Gas Middle East (7 Dec). Updates SQ-0121 and SQ-0126. Brent at $93.73 (Gulf News 7 Dec). Relevant to ER-01 and ER-02."
+  }
+ ],
+ "new_sources": []
+}
