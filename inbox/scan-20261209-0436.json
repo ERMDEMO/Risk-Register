@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-09T04:36:15Z",
+ "by": "claude",
+ "note": "Daily scan 9 Dec: JMIC raises the Gulf of Oman threat and reports GPS jamming strongest off Abu Dhabi; Qatari LNG carrier hit in the Gulf.",
+ "signals": [
+  {
+   "captured": "2026-12-09",
+   "published": "2026-12-06",
+   "source": "UKMTO advisories",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf",
+   "summary": "JMIC Advisory 120 (6 Dec) raised the Gulf of Oman threat to SUBSTANTIAL after five attacks on anchored tankers east of Fujairah, Khor Fakkan and Dibba on 4-6 Dec; Hormuz stays SEVERE. GNSS interference roughly doubled on 5 Dec, strongest along the UAE coast off Dubai, Sharjah and Abu Dhabi. CENTCOM destroyed a second IRGC mine-laying drone boat on 3 Dec. 212 incidents since 1 March.",
+   "level": "Local",
+   "area": "Supply chain",
+   "func": "Procurement and supply chain",
+   "horizon": "Short",
+   "touches": "Yes",
+   "conf": "High",
+   "check": "The official threat for the UAE east coast has gone up, and GPS jamming is now strongest off Abu Dhabi. Confirm fallback routing for critical spares away from Fujairah and Khor Fakkan, and check that GPS-timed protection and SCADA have holdover or backup time sources.",
+   "checked": "Yes",
+   "decision": "Add to existing risk",
+   "risk_id": "ER-01",
+   "notes": "Opened the JMIC Advisory Update 120 PDF on ukmto.org (cut-off 6 Dec 13:00 UTC). Official source, grade A. Confirms SQ-0126 and SQ-0128; GNSS point also relevant to ER-02."
+  },
+  {
+   "captured": "2026-12-09",
+   "published": "2026-12-08",
+   "source": "Gulf News / Khaleej Times / TradeArabia: UAE business and utilities",
+   "url": "https://gulfnews.com/world/mena/uae-residents-updates-saudi-gas-station-drone-attack-qatar-tanker-strike-flights-1.500776110",
+   "summary": "On 8 Dec Nakilat's LNG tanker Umm Salal was struck by an unidentified object in the Gulf; no injuries, damage being assessed. Qatar blamed Iran and the UAE condemned the attack. It is the third LNG carrier hit in a week. A Houthi drone hit an LPG station in Khamis Mushait, injuring four. The US Treasury warned of a 'devastating response' if Iran attacks US allies.",
+   "level": "Regional",
+   "area": "Supply chain",
+   "func": "Procurement and supply chain",
+   "horizon": "Short",
+   "touches": "Unsure",
+   "conf": "High",
+   "check": "Qatari LNG and gas are part of the region's power fuel supply. Ask generation partners whether Qatari LNG or Dolphin pipeline gas could be affected and how much back-up fuel plants have for winter.",
+   "checked": "Yes",
+   "decision": "Watch",
+   "risk_id": "",
+   "notes": "Opened Gulf News (8 Dec, grade C) citing Qatar, the UAE foreign ministry and the Saudi energy ministry. Follows SQ-0121 and SQ-0129. Relevant to ER-02."
+  }
+ ],
+ "new_sources": []
+}
