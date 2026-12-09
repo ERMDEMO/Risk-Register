@@ -1,6 +1,6 @@
 {
- "exported_at": "2026-12-08T15:08:24.000Z",
- "next_signal_id": "SQ-0130",
+ "exported_at": "2026-12-09T04:36:34.000Z",
+ "next_signal_id": "SQ-0132",
  "risks": [
   {
    "id": "ER-01",
@@ -538,6 +538,24 @@
    "proposed": true,
    "risk_id": "",
    "summary": "UKMTO reported a second LNG carrier hit by a projectile while leaving Hormuz on 7 Dec; an onboard fire was not fully contained, crew safe, v"
+  },
+  {
+   "id": "SQ-0130",
+   "captured": "2026-12-09",
+   "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf",
+   "decision": "Add to existing risk",
+   "proposed": true,
+   "risk_id": "ER-01",
+   "summary": "JMIC Advisory 120 (6 Dec) raised the Gulf of Oman threat to SUBSTANTIAL after five attacks on anchored tankers east of Fujairah, Khor Fakkan"
+  },
+  {
+   "id": "SQ-0131",
+   "captured": "2026-12-09",
+   "url": "https://gulfnews.com/world/mena/uae-residents-updates-saudi-gas-station-drone-attack-qatar-tanker-strike-flights-1.500776110",
+   "decision": "Watch",
+   "proposed": true,
+   "risk_id": "",
+   "summary": "On 8 Dec Nakilat's LNG tanker Umm Salal was struck by an unidentified object in the Gulf; no injuries, damage being assessed. Qatar blamed I"
   }
  ],
  "sources": [
